@@ -10,9 +10,4 @@
 The SILC Group is an alternative assets solutions specialist servicing the unique needs of investment managers, asset sponsors and wholesale investors through our distinct portfolio, digital and capital solutions.
 
 ### The Technology Team
-As the company's technology team, we aim to provide digital solutions required by either the operations or marketing teams. Our members consist of the following talented individuals:
-| Name               | Role               |
-|--------------------|--------------------|
-| Jyothsna Sindhu Gorantla  | Software Tester    |
-| Raqif Mahat | Back End Engineer |
-| Edison Chong  | DevOps Engineer  |
+We build the internal tools, integrations and automations that support the SILC Group's operations and investment teams.
